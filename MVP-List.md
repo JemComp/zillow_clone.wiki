@@ -8,11 +8,11 @@
 >   * Features such as favorites will be limited to logged in users
 
 3. Listings
-  > * Users can view listings of houses in an area
->   * listings will display house information, with pricing and images
+>  * Users can view listings of houses in an area
+>  * listings will display house information, with pricing and images
 
 4. Favorites.
-  > * Logged in users can favorite houses 
+>   * Logged in users can favorite houses 
 >   * Favorited listings will be saved and be highlighted 
 
 5. Maps - Google Maps
