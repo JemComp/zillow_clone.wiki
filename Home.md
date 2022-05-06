@@ -2,5 +2,5 @@ Welcome to the zillow_clone wiki!
 
 #  Zillow_clone design documents
 
-* MVP list
+* [MVP List](./MVP-List)
 * Schema
